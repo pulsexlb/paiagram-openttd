@@ -1,0 +1,15 @@
+[package]
+name = "paiagram-openttd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy-moder-api = { path = "../bevy-moder/crates/bevy-moder-api" }
+paiagram-sdk = { path = "../Paiagram/crates/paiagram-sdk" }
+openttd-train-order = { path = "../ottd-train-order-port/openttd-train-order", default-features = false, features = ["wasi"] }
+ctor = "0.4"
+anyhow = "1.0.103"
+
+[lib]
+crate-type = ["cdylib"]
+
